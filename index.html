@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Para Luan ❤️</title>
+
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Georgia', serif;
+}
+
+
+body{
+
+    min-height:100vh;
+    background:
+    radial-gradient(circle at top,#3b0015,#050505 70%);
+
+    color:white;
+    overflow-x:hidden;
+
+}
+
+
+
+/* tela inicial */
+
+.inicio{
+
+    height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:20px;
+
+}
+
+
+
+.inicio h1{
+
+    font-size:45px;
+    color:#d4af37;
+    animation:aparecer 2s;
+
+}
+
+
+.inicio p{
+
+    font-size:22px;
+    margin:20px;
+    color:#eee;
+
+}
+
+
+
+button{
+
+    border:none;
+    padding:15px 35px;
+    border-radius:30px;
+    font-size:18px;
+    cursor:pointer;
+
+}
+
+
+
+.inicio button{
+
+    background:#d4af37;
+    color:black;
+
+}
+
+
+
+/* conteúdo */
+
+
+.surpresa{
+
+    display:none;
+    text-align:center;
+    padding:40px 20px;
+
+}
+
+
+
+.surpresa h2{
+
+    color:#d4af37;
+    margin-bottom:25px;
+
+}
+
+
+
+.foto-container img{
+
+    width:300px;
+    height:300px;
+    object-fit:cover;
+    border-radius:20px;
+    border:4px solid #d4af37;
+
+    box-shadow:0 0 30px #d4af37;
+
+}
+
+
+
+/* contador */
+
+
+.contador{
+
+    margin:40px auto;
+    padding:25px;
+    max-width:500px;
+
+    background:rgba(255,255,255,0.08);
+    border-radius:20px;
+
+}
+
+
+#tempo{
+
+    font-size:25px;
+    color:#d4af37;
+
+}
+
+
+
+/* carta */
+
+
+.carta{
+
+    max-width:700px;
+    margin:auto;
+    line-height:1.8;
+
+    background:rgba(255,255,255,0.07);
+    padding:30px;
+
+    border-radius:25px;
+
+    font-size:18px;
+
+}
+
+
+
+/* pergunta */
+
+
+.pergunta{
+
+    margin-top:50px;
+
+}
+
+
+#sim{
+
+    background:#d4af37;
+    color:black;
+
+}
+
+
+
+#nao{
+
+    background:#444;
+    color:white;
+    position:absolute;
+
+}
+
+
+
+
+.coracao{
+
+    position:fixed;
+    bottom:-10px;
+    animation:subir 5s linear infinite;
+    color:#ff1744;
+
+}
+
+
+
+
+@keyframes subir{
+
+0%{
+
+transform:translateY(0);
+opacity:1;
+
+}
+
+
+100%{
+
+transform:translateY(-100vh);
+opacity:0;
+
+}
+
+}
+
+
+
+@keyframes aparecer{
+
+from{
+
+opacity:0;
+transform:translateY(-30px);
+
+}
+
+to{
+
+opacity:1;
+transform:translateY(0);
+
+}
+
+}
+
+
+</style>
+
+
+</head>
+
+
+
+<body>
+
+
+
+<section class="inicio" id="inicio">
+
+
+<h1>
+Para Luan Scussiato ❤️
+</h1>
+
+
+<p>
+Uma pequena surpresa feita com todo meu amor...
+</p>
+
+
+<button onclick="abrir()">
+Abrir surpresa ✨
+</button>
+
+
+</section>
+
+
+
+
+<section class="surpresa" id="surpresa">
+
+
+
+<h2>
+Nossa história ❤️
+</h2>
+
+
+
+<div class="foto-container">
+
+<!-- COLOQUE SUA FOTO AQUI -->
+<img src="nossa-foto.jpg">
+
+</div>
+
+
+
+
+<div class="contador">
+
+
+<h2>
+Nosso tempo juntos ⏳
+</h2>
+
+
+<p id="tempo">
+
+Carregando...
+
+</p>
+
+
+</div>
+
+
+
+
+
+<div class="carta">
+
+
+<h2>
+Meu amor❤️
+</h2>
+
+
+<p>
+
+
+Às vezes eu paro para pensar em como uma pessoa pode chegar
+e transformar tudo de uma forma tão bonita.
+
+<br><br>
+
+Desde que você entrou na minha vida, meus dias ficaram mais
+felizes e momentos simples ganharam um significado especial.
+
+<br><br>
+
+Eu amo nossas conversas, nossas risadas e tudo aquilo que
+estamos construindo juntos.
+
+<br><br>
+
+Você se tornou meu lugar de paz, meu sorriso nos dias difíceis
+e uma das partes mais lindas da minha história.
+
+<br><br>
+
+Eu não sei o que o futuro guarda para nós, mas sei que quero
+continuar criando memórias, Eu te amooo de mais meu garoto! Voce é tudo pra mim!!!
+
+<br><br>
+
+Obrigada por ser você ❤️
+
+<br><br>
+
+
+<b>
+Com amor, Evelyn ❤️
+</b>
+
+
+</p>
+
+
+</div>
+
+
+
+
+
+<div class="pergunta">
+
+
+<h1>
+Luan, você quer passar o resto da vida comigo? 💍
+</h1>
+
+
+
+<button id="sim" onclick="sim()">
+Sim ❤️
+</button>
+
+
+
+<button id="nao">
+Não 😢
+</button>
+
+
+
+</div>
+
+
+
+</section>
+
+
+
+
+
+
+<script>
+
+
+function abrir(){
+
+document.getElementById("inicio").style.display="none";
+
+document.getElementById("surpresa").style.display="block";
+
+
+}
+
+
+
+function contador(){
+
+
+let inicio = new Date("2026-06-01T00:00:00");
+
+let agora = new Date();
+
+
+let tempo = agora - inicio;
+
+
+
+let dias = Math.floor(tempo/(1000*60*60*24));
+
+let horas = Math.floor((tempo/(1000*60*60))%24);
+
+let minutos = Math.floor((tempo/(1000*60))%60);
+
+let segundos = Math.floor((tempo/1000)%60);
+
+
+
+document.getElementById("tempo").innerHTML =
+
+dias+" dias ❤️ "+
+horas+" horas ❤️ "+
+minutos+" minutos ❤️ "+
+segundos+" segundos";
+
+
+}
+
+
+
+setInterval(contador,1000);
+
+contador();
+
+
+
+
+
+let botaoNao=document.getElementById("nao");
+
+
+botaoNao.addEventListener("mouseover",()=>{
+
+
+let x=Math.random()*80;
+
+let y=Math.random()*80;
+
+
+botaoNao.style.left=x+"%";
+
+botaoNao.style.top=y+"%";
+
+
+});
+
+
+
+
+
+function sim(){
+
+
+alert("Eu sabiaaa ❤️🥹 Você escolheu ficar comigo para sempre!");
+
+}
+
+
+
+
+function coracao(){
+
+
+let c=document.createElement("div");
+
+c.className="coracao";
+
+c.innerHTML="❤️";
+
+c.style.left=Math.random()*100+"vw";
+
+c.style.fontSize=(Math.random()*30+10)+"px";
+
+
+document.body.appendChild(c);
+
+
+setTimeout(()=>{
+
+c.remove();
+
+},5000);
+
+
+}
+
+
+setInterval(coracao,300);
+
+
+
+</script>
+
+
+
+</body>
+
+</html>
